@@ -1,0 +1,20 @@
+# Environment files
+.env
+!.env.example
+# Dependencies
+node_modules/
+
+# Cache
+.cache/
+
+# Logs
+*.log
+*.logs
+
+# Tests
+tests/
+
+# Uploaded images and videos (stored on the server, not in git)
+uploads/
+
+build/
