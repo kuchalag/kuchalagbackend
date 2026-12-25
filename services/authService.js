@@ -1,5 +1,5 @@
 const Admin = require("../models/adminModel");
-const argon2 = require("argon2");
+const argon2 = require("../utils/argon2");
 const jwt = require("jsonwebtoken");
 const sendOtpToEmail = require("../utils/sendOtp");
 const Users = require("../models/userModel");

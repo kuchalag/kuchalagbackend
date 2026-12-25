@@ -6,7 +6,7 @@ FROM node:22-bullseye AS builder
 # Set working directory
 WORKDIR /app
 
-# Install system dependencies required for native modules (argon2 etc.)
+# Install system dependencies required for native modules
 RUN apt-get update && apt-get install -y \
     python3 \
     make \
@@ -17,7 +17,7 @@ RUN apt-get update && apt-get install -y \
 COPY package*.json ./
 
 # Install dependencies
-RUN npm install --build-from-source=argon2
+RUN npm install
 
 # Copy EVERYTHING from repo (build, admin, services, etc.)
 COPY . .

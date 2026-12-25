@@ -1,6 +1,6 @@
 require("dotenv").config();
 const mongoose = require("mongoose");
-const argon2 = require("argon2");
+const argon2 = require("../utils/argon2");
 const envSecrets = require("./index");
 const Admin = require("../models/adminModel");
 const Product = require("../models/productsModel");

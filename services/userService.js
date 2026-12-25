@@ -1,6 +1,6 @@
 // authService.js
 const User = require("../models/userModel");
-const argon2 = require("argon2");
+const argon2 = require("../utils/argon2");
 const jwt = require("jsonwebtoken");
 const { OAuth2Client } = require("google-auth-library");
 const sendOtpModule = require("../utils/sendOtp");
